@@ -328,10 +328,7 @@ class BTSolver:
         return [val for val, count in lcv_values]
 
     """
-         Optional TODO: Implement your own advanced Value Heuristic
-
-         Completing the three tourn heuristic will automatically enter
-         your program into a tournament.
+         Advanced Value Heuristic (Tournament Heuristic)
      """
     def getTournVal ( self, v ):
         return self.getValuesLCVOrder(v)
